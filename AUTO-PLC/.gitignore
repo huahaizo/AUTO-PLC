@@ -1,0 +1,11 @@
+.vs/
+bin/
+obj/
+AutoPlcSettings.json
+ChatDatabases/
+*.user
+*.suo
+*.cache
+*.pdb
+*.exe
+*.exe.config
